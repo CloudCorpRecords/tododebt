@@ -19,7 +19,7 @@
  */
 import type { SourceFile, TodoDebtResult, TodoEntry } from "./types.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export const DEFAULT_MARKERS = ["TODO", "FIXME", "HACK"] as const;
 
