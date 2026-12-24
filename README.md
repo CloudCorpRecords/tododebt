@@ -71,6 +71,8 @@ npm test        # tsx --test test/*.test.ts (pure local, no network)
 npm run dev     # run the CLI from source
 ```
 
+Built alongside [Xod](https://github.com/CloudCorpRecords/xod), the auto approver for AI agents.
+
 ## License
 
 MIT — Copyright (c) 2026 Rene Turcios
